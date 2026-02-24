@@ -13,13 +13,37 @@
 			gradient: 'from-yellow-600 via-amber-500 to-orange-400',
 			glowColor: '#ca8a04',
 			bgGradient: 'linear-gradient(135deg, #1c1917 0%, #362f28 50%, #523f33 100%)',
+			skills: [				
+				{ name: 'Python', level: 95, icon: 'python' },
+				//{ name: 'Go', level: 60, icon: 'Go' },
+				{ name: 'C++', level: 95, icon: 'cpp' },
+				{ name: 'Java', level: 50, icon: 'java' },
+				{ name: 'TypeScript', level: 50, icon: 'ts' },
+				{ name: 'JavaScript', level: 50, icon: 'js' },				
+			]
+		},
+		{
+			id: 'ai',
+			title: 'AI & Machine Learning',
+			icon: Cpu,
+			gradient: 'from-fuchsia-700 via-rose-600 to-red-600',
+			glowColor: '#be123c',
+			bgGradient: 'linear-gradient(135deg, #2d0014 0%, #4c0519 50%, #6d0a27 100%)',
 			skills: [
-				{ name: 'TypeScript', level: 95, icon: 'ts' },
-				{ name: 'JavaScript', level: 92, icon: 'js' },
-				{ name: 'Python', level: 88, icon: 'python' },
-				{ name: 'Java', level: 60, icon: 'java' },
-				{ name: 'Go', level: 60, icon: 'Go' },
-				{ name: 'C++', level: 60, icon: 'cpp' }
+				{ name: 'Machine Learning', level: 78, icon: 'scikit-learn' },
+				{ name: 'PyTorch', level: 78, icon: 'agentic-ai' },
+				{ name: 'TensorFlow', level: 78, icon: 'tensorflow' },
+				{ name: 'LLMs', level: 90, icon: 'llms' },
+				{
+					name: 'Pandas',
+					level: 75,
+					icon: 'pandas'
+				},
+				{
+					name: 'AI Automation',
+					level: 75,
+					icon: 'ai-automation'
+				}
 			]
 		},
 		{
@@ -30,12 +54,12 @@
 			glowColor: '#1d4ed8',
 			bgGradient: 'linear-gradient(135deg, #0c1a2e 0%, #1e3a8a 50%, #172554 100%)',
 			skills: [
-				{ name: 'React.js', level: 95, icon: 'react' },
-				{ name: 'Next.js', level: 95, icon: 'nextjs' },
-				{ name: 'Svelte/SvelteKit', level: 70, icon: 'svelte' },
-				{ name: 'Node.js/Nest.js', level: 90, icon: 'nodejs' },
-				{ name: 'FastAPI', level: 75, icon: 'fastapi' },
-				{ name: 'LangChain', level: 75, icon: 'langchain' }
+				{ name: 'FastAPI', level: 90, icon: 'fastapi' },
+				{ name: 'LangChain', level: 90, icon: 'langchain' },
+				{ name: 'React.js', level: 50, icon: 'react' },
+				{ name: 'Next.js', level: 50, icon: 'nextjs' },
+				{ name: 'Svelte/SvelteKit', level: 55, icon: 'svelte' },
+				{ name: 'Node.js/Nest.js', level: 50, icon: 'nodejs' },				
 			]
 		},
 		{
@@ -56,30 +80,6 @@
 			]
 		},
 		{
-			id: 'ai',
-			title: 'AI & Machine Learning',
-			icon: Cpu,
-			gradient: 'from-fuchsia-700 via-rose-600 to-red-600',
-			glowColor: '#be123c',
-			bgGradient: 'linear-gradient(135deg, #2d0014 0%, #4c0519 50%, #6d0a27 100%)',
-			skills: [
-				{ name: 'Machine Learning', level: 78, icon: 'scikit-learn' },
-				{ name: 'Data Science', level: 78, icon: 'pandas' },
-				{ name: 'TensorFlow', level: 78, icon: 'tensorflow' },
-				{ name: 'LLMs', level: 90, icon: 'llms' },
-				{
-					name: 'Agentic AI',
-					level: 75,
-					icon: 'agentic-ai'
-				},
-				{
-					name: 'AI Automation',
-					level: 75,
-					icon: 'ai-automation'
-				}
-			]
-		},
-		{
 			id: 'fields',
 			title: 'Expertise Fields',
 			icon: Sparkles,
@@ -87,21 +87,23 @@
 			glowColor: '#a1a1aa',
 			bgGradient: 'linear-gradient(135deg, #27272a 0%, #3f3f46 50%, #52525b 100%)',
 			skills: [
-				{ name: 'Full-Stack Dev', level: 95, icon: 'html' },
-				{ name: 'API Design', level: 85, icon: 'graphql' },
-				{ name: 'Artificial Intelligence', level: 85, icon: 'ai-automation' },
-				{
-					name: 'Teaching',
-					level: 95,
-					icon: 'teaching'
-				},
-				{ name: 'Content Creation', level: 85, icon: 'instagram' },
+				
+				{ name: 'Artificial Intelligence', level: 95, icon: 'ai-automation' },
+				// {
+				// 	name: 'Teaching',
+				// 	level: 95,
+				// 	icon: 'teaching'
+				// },
+				//{ name: 'Content Creation', level: 85, icon: 'instagram' },
 
 				{
 					name: 'Mobile Dev',
 					level: 60,
 					icon: 'flutter'
-				}
+				},
+
+				{ name: 'Full-Stack Dev', level: 50, icon: 'html' },
+				{ name: 'API Design', level: 60, icon: 'graphql' },
 			]
 		}
 	];

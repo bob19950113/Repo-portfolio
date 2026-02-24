@@ -153,11 +153,11 @@
 							<span>GitHub</span>
 							<ExternalLink class="w-3 h-3" />
 						</a>
-						<a href={aboutMeData.linkedin} target="_blank" class="contact-item">
+						<!-- <a href={aboutMeData.linkedin} target="_blank" class="contact-item">
 							<Linkedin class="w-4 h-4" />
 							<span>LinkedIn</span>
 							<ExternalLink class="w-3 h-3" />
-						</a>
+						</a> -->
 					</div>
 				</div>
 			</div>

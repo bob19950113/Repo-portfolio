@@ -4,7 +4,7 @@ export const aboutMeData = {
 	location: 'Bucharest, Romania',
 	email: 'bobmaxner05@gmail.com',
 	github: 'https://github.com/bob19950113',
-	linkedin: 'https://www.linkedin.com/in/bob19950113/',
+	//linkedin: 'https://www.linkedin.com/in/bob19950113/',
 	instagram: 'https://www.instagram.com/bob.coding/',
 	profilePicture: 'https://avatars.githubusercontent.com/u/96486453?v=4',
 	stats: [
@@ -36,7 +36,7 @@ export const aboutMeData = {
     location: 'Bucharest, Romania',
     email: 'bobmaxner05@gmail.com',
     github: 'https://github.com/bob19950113',
-    linkedin: 'https://www.linkedin.com/in/bob19950113/',
+
     instagram: 'https://www.instagram.com/bob.coding/',
     profilePicture: 'https://avatars.githubusercontent.com/u/96486453?v=4',
     stats: [
